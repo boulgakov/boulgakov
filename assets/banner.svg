@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Atelier Boulgakov — agent harnesses, context engineering, evaluation">
+  <style>
+    .bg { fill: #fafaf7; }
+    .title { font: 600 44px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #16161a; letter-spacing: -0.5px; }
+    .sub { font: 400 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #6e6e75; }
+    .box { fill: #ffffff; stroke: #d6d6d0; stroke-width: 1.5; }
+    .box.on { stroke: #c2410c; stroke-width: 2; }
+    .num { font: 600 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c2410c; }
+    .lbl { font: 400 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #16161a; }
+    .wire { stroke: #c9c9c2; stroke-width: 1.5; fill: none; }
+    .dot { fill: #c2410c; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      .title, .lbl { fill: #e6edf3; }
+      .sub { fill: #7d8590; }
+      .box { fill: #161b22; stroke: #30363d; }
+      .box.on { stroke: #f78166; }
+      .num, .dot { fill: #f78166; }
+      .wire { stroke: #30363d; }
+    }
+  </style>
+  <rect class="bg" width="1200" height="300" rx="14"/>
+
+  <text class="title" x="64" y="104">atelier boulgakov</text>
+  <text class="sub" x="64" y="140">agent harnesses · context engineering · evaluation</text>
+
+  <!-- ICM-style staged pipeline: numbered folders, one contract each -->
+  <g transform="translate(64,190)">
+    <rect class="box" x="0" y="0" width="230" height="58" rx="8"/>
+    <text class="num" x="18" y="35">01</text><text class="lbl" x="54" y="35">intake/</text>
+
+    <path class="wire" d="M230 29 H290"/><circle class="dot" cx="290" cy="29" r="3"/>
+    <rect class="box" x="290" y="0" width="230" height="58" rx="8"/>
+    <text class="num" x="308" y="35">02</text><text class="lbl" x="344" y="35">context/</text>
+
+    <path class="wire" d="M520 29 H580"/><circle class="dot" cx="580" cy="29" r="3"/>
+    <rect class="box on" x="580" y="0" width="230" height="58" rx="8"/>
+    <text class="num" x="598" y="35">03</text><text class="lbl" x="634" y="35">run/</text>
+
+    <path class="wire" d="M810 29 H870"/><circle class="dot" cx="870" cy="29" r="3"/>
+    <rect class="box" x="870" y="0" width="202" height="58" rx="8"/>
+    <text class="num" x="888" y="35">04</text><text class="lbl" x="924" y="35">eval/</text>
+  </g>
+</svg>
